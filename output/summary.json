@@ -1,0 +1,206 @@
+[
+  {
+    "id": "INC001",
+    "title": "Order database timeout on production cluster",
+    "description": "During the morning order window, the storefront could not complete database calls because TCP connections to 192.168.1.45 were timing out in the production network segment.",
+    "reported_by": "ops.control@northwindretail.test",
+    "timestamp": "2026-04-28T08:05:00+00:00",
+    "assigned_team": "Network Operations",
+    "type": "NetworkIncident",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-001",
+      "jira": "TRIAGE-1",
+      "azure": 1001
+    },
+    "affected_host": "Order",
+    "protocol": "TCP"
+  },
+  {
+    "id": "INC004",
+    "title": "Distribution switch offline in data center rack B",
+    "description": "A distribution switch in rack B is down, VLAN 20 traffic is unavailable, and production warehouse scanners cannot reach inventory services.",
+    "reported_by": "noc@northwindretail.test",
+    "timestamp": "2026-04-28T09:42:00+00:00",
+    "assigned_team": "Network Operations",
+    "type": "NetworkIncident",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-002",
+      "jira": "TRIAGE-2",
+      "azure": 1002
+    },
+    "affected_host": "Distribution",
+    "protocol": "unknown"
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on finance workstation",
+    "description": "Endpoint protection raised a ransomware alert on a finance workstation and blocked malware activity while the user was opening an invoice attachment.",
+    "reported_by": "edr@northwindretail.test",
+    "timestamp": "2026-04-28T10:01:00+00:00",
+    "assigned_team": "Security Operations",
+    "type": "SecurityIncident",
+    "severity": "critical",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-003",
+      "jira": "TRIAGE-3",
+      "azure": 1003
+    },
+    "threat_type": "ransomware",
+    "source_ip": "unknown"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts against payroll portal",
+    "description": "The identity monitor recorded repeated unauthorized login attempts from 203.0.113.77 against payroll accounts, and the lockout workflow is failing for several users.",
+    "reported_by": "iam.alerts@northwindretail.test",
+    "timestamp": "2026-04-28T08:17:00+00:00",
+    "assigned_team": "Security Operations",
+    "type": "SecurityIncident",
+    "severity": "high",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-004",
+      "jira": "TRIAGE-4",
+      "azure": 1004
+    },
+    "threat_type": "suspicious login",
+    "source_ip": "203.0.113.77"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service throws NullPointerException",
+    "description": "Store associates report that checkout is failing during cart submission. The latest stack trace shows a NullPointerException in the payment validation component.",
+    "reported_by": "app.support@northwindretail.test",
+    "timestamp": "2026-04-28T09:10:00+00:00",
+    "assigned_team": "Application Support",
+    "type": "AppIncident",
+    "severity": "high",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-005",
+      "jira": "TRIAGE-5",
+      "azure": 1005
+    },
+    "app_name": "Checkout",
+    "error_code": "NullPointerException"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout with HTTP-503 responses",
+    "description": "Payment API calls are failing with HTTP-503 responses from the external gateway, leaving customer checkout unavailable for card payments.",
+    "reported_by": "payments@northwindretail.test",
+    "timestamp": "2026-04-28T10:25:00+00:00",
+    "assigned_team": "Application Support",
+    "type": "AppIncident",
+    "severity": "high",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-006",
+      "jira": "TRIAGE-6",
+      "azure": 1006
+    },
+    "app_name": "Payment",
+    "error_code": "HTTP-503"
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "Store users report intermittent packet loss over UDP traffic on VLAN 30 between two branch routers during inventory sync.",
+    "reported_by": "network.monitor@northwindretail.test",
+    "timestamp": "2026-04-28T11:03:00+00:00",
+    "assigned_team": "Network Operations",
+    "type": "NetworkIncident",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-007",
+      "jira": "TRIAGE-7",
+      "azure": 1007
+    },
+    "affected_host": "Intermittent",
+    "protocol": "UDP"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by 3 employees",
+    "description": "Three employees forwarded a phishing email with suspicious links to the security mailbox. Mail filters show medium warning indicators only.",
+    "reported_by": "mail.security@northwindretail.test",
+    "timestamp": "2026-04-28T11:41:00+00:00",
+    "assigned_team": "Security Operations",
+    "type": "SecurityIncident",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-008",
+      "jira": "TRIAGE-8",
+      "azure": 1008
+    },
+    "threat_type": "phishing",
+    "source_ip": "unknown"
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow - P95 latency 4.2s",
+    "description": "The customer profile API is slow and degraded during peak traffic. Warning logs show P95 latency above the service target with no full interruption.",
+    "reported_by": "apm@northwindretail.test",
+    "timestamp": "2026-04-28T12:15:00+00:00",
+    "assigned_team": "Application Support",
+    "type": "AppIncident",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-009",
+      "jira": "TRIAGE-9",
+      "azure": 1009
+    },
+    "app_name": "API",
+    "error_code": "unknown"
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on 10.2.0.0/16",
+    "description": "DNS resolution is intermittent for services in 10.2.0.0/16, and ICMP checks show warning-level packet drops between resolver nodes.",
+    "reported_by": "dns.monitor@northwindretail.test",
+    "timestamp": "2026-04-28T14:05:00+00:00",
+    "assigned_team": "Network Operations",
+    "type": "NetworkIncident",
+    "severity": "medium",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-010",
+      "jira": "TRIAGE-10",
+      "azure": 1010
+    },
+    "affected_host": "DNS",
+    "protocol": "DNS"
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed - non-production env",
+    "description": "The nightly analytics job failed in a non-production environment with a known validation error code after a schema test run.",
+    "reported_by": "data.ops@northwindretail.test",
+    "timestamp": "2026-04-28T13:00:00+00:00",
+    "assigned_team": "Application Support",
+    "type": "AppIncident",
+    "severity": "low",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-011",
+      "jira": "TRIAGE-11",
+      "azure": 1011
+    },
+    "app_name": "Scheduled",
+    "error_code": "unknown"
+  },
+  {
+    "id": "INC011",
+    "title": "Minor firewall rule misconfiguration found",
+    "description": "A routine review found a firewall rule misconfiguration with no unauthorized access and no customer impact.",
+    "reported_by": "sec.review@northwindretail.test",
+    "timestamp": "2026-04-28T13:30:00+00:00",
+    "assigned_team": "Security Operations",
+    "type": "SecurityIncident",
+    "severity": "low",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-012",
+      "jira": "TRIAGE-12",
+      "azure": 1012
+    },
+    "threat_type": "firewall rule",
+    "source_ip": "unknown"
+  }
+]
